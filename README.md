@@ -4,7 +4,7 @@ Commands used in the V Cloud AI video (Telugu).
 
 - YouTube channel: https://www.youtube.com/@v-cloud-ai
 - Website: https://vishnurachapudi.com
-- Video: PASTE VIDEO LINK HERE
+- Video: https://youtu.be/to_V0LhpL7E?si=buxpL27DhmARxPTH
 
 ## What this covers
 
